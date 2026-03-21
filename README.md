@@ -23,7 +23,7 @@ We used software engineering principles to keep our code clean and easy to maint
 * Facade Design Pattern: We used a `CampusRezFacade` class to prevent tightly coupled code. The frontend only talks to this Facade using the `book_workspace()` method. The Facade handles the complex backend services (`AuthService`, `FacilityService`, and `BookingService`) behind the scenes.
 
 ## Tech Stack
-* Language: Python / C#
+* Language: Python / C# / JavaScript
 * Architecture: Layered Architecture
 * Design Pattern: Facade Pattern (GoF)
 * Version Control: Git & GitHub
