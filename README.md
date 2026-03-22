@@ -4,7 +4,7 @@ Term Project for COMP 3304 - Software Design Patterns
 Yaşar University - Computer Engineering
 
 ## About the Project
-CampusRez is a system to help students book library study rooms and equipment easily. It helps prevent booking conflicts and provides different interfaces for students and facility managers.
+CampusRez is a system to help students book library study rooms and equipment easily. It helps prevent booking conflicts and provides different interfaces for students and facility managers. Our primary goal is to provide a seamless user experience while ensuring that university resources are utilized efficiently. We focus on creating a scalable system that can be easily adapted to different campus facilities in the future.
 
 ## Key Features
 
