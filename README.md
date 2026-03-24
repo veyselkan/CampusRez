@@ -7,7 +7,7 @@ Yaşar University - Computer Engineering
 CampusRez is a system to help students book library study rooms and equipment easily. It helps prevent booking conflicts and provides different interfaces for students and facility managers. Our primary goal is to provide a seamless user experience while ensuring that university resources are utilized efficiently. We focus on creating a scalable system that can be easily adapted to different campus facilities in the future.
 
 ## Key Features
-
+CampusRez offers a comprehensive set of features designed to streamline room and resource bookings across the campus. It provides a user-centric experience with distinct capabilities for both students and administrators.
 **For Students:**
 * View Availability: Check if rooms or workspaces are empty.
 * Make Reservation: Book a room for a specific time.
